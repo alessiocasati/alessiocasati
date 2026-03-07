@@ -39,10 +39,7 @@ Here are the tools and languages I use daily for my academic and personal projec
 
 ### 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alessiocasati&show_icons=true&theme=radical&hide_border=true&v=1" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=alessiocasati&layout=compact&theme=radical&hide_border=true&v=1" alt="Top Languages" />
-</p>
+![Profile Views](https://komarev.com/ghpvc/?username=alessiocasati&color=blue&style=flat-square&label=PROFILE+VIEWS)
 
 ---
 
