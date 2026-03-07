@@ -37,12 +37,6 @@ Here are the tools and languages I use daily for my academic and personal projec
 
 ---
 
-### 📊 GitHub Stats
-
-![Profile Views](https://komarev.com/ghpvc/?username=alessiocasati&color=blue&style=flat-square&label=PROFILE+VIEWS)
-
----
-
 ### 🎓 Education
 
 * **BSc in Computer Science and Engineering**
