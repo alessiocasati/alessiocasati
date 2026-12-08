@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
   <title id="t">Alessio Casati</title>
-  <desc id="d">MSc Data Science student (EIT Digital, Politecnico di Milano and KTH), Software and AI Engineer Intern at Gedyon, Tech Ambassador at Inditex.</desc>
+  <desc id="d">MSc Data Science student at the EIT Digital Master School (Politecnico di Milano and KTH), Tech Ambassador at Inditex.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#070B1A"/>
@@ -80,8 +80,8 @@
       <g class="fade d3">
         <text x="64" y="218" fill="#22D3EE">&gt;</text>
       </g>
-      <text class="role r1" x="90" y="218">MSc Data Science · EIT Digital Master School</text>
-      <text class="role r2" x="90" y="218">Software &amp; AI Engineer Intern @ Gedyon</text>
+      <text class="role r1" x="90" y="218">MSc Data Science Student · EIT Digital</text>
+      <text class="role r2" x="90" y="218">MSc Computer Science &amp; Eng. @ Politecnico di Milano</text>
       <text class="role r3" x="90" y="218">Tech Ambassador @ Inditex</text>
       <text class="role r4" x="90" y="218">Next stop: KTH Stockholm · Large Scale Data Mining</text>
     </g>

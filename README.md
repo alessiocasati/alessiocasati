@@ -1,5 +1,5 @@
 <a href="https://www.linkedin.com/in/alessiocasati/">
-  <img src="./assets/header.svg" alt="Alessio Casati — MSc Data Science @ EIT Digital · Software & AI Engineer Intern @ Gedyon · Tech Ambassador @ Inditex" width="100%"/>
+  <img src="./assets/header.svg" alt="Alessio Casati — MSc Data Science Student @ EIT Digital (Politecnico di Milano · KTH) · Tech Ambassador @ Inditex" width="100%"/>
 </a>
 
 <p align="center">
@@ -13,9 +13,9 @@
 
 ## `$ whoami`
 
-I'm a **Computer Science Engineer** from Milan, now doing the **EIT Digital Master School in Data Science** — a two-year double degree between **Politecnico di Milano** and **KTH Royal Institute of Technology** in Stockholm.
+I'm an **MSc student in Data Science** at the **EIT Digital Master School** — a two-year double degree that takes me from **Politecnico di Milano**, where I'm studying Computer Science & Engineering, to **KTH Royal Institute of Technology** in Stockholm, where I'll focus on **Large Scale Data Mining**. Before that I earned my BSc in Computer Science & Engineering at Polimi.
 
-By day I ship code as a **Software & AI Engineer Intern at Gedyon**, working across a full-stack web portal and its databases while helping integrate **LLMs and AI agents** into the product. On the side I'm an **Inditex Tech Ambassador**, building AI prototypes and tackling digital-accessibility challenges with one of the largest tech teams in retail.
+Outside the classroom I'm an **Inditex Tech Ambassador**, building AI prototypes and tackling digital-accessibility challenges with one of the largest tech teams in retail, and I keep my hands dirty with real-world software and LLM integration work.
 
 I care about the boring-but-hard stuff that makes AI actually work: **clean data, efficient algorithms and systems that scale**.
 
@@ -23,7 +23,7 @@ I care about the boring-but-hard stuff that makes AI actually work: **clean data
 class Alessio:
     location   = "Milan, IT → Stockholm, SE (2027)"
     studying   = ["MSc CSE @ Polimi", "MSc Data Science @ EIT Digital", "Large Scale Data Mining @ KTH"]
-    working_on = ["LLM & AI-agent integration @ Gedyon", "AI prototyping @ Inditex Tech Ambassadors"]
+    working_on = ["AI prototyping @ Inditex Tech Ambassadors", "LLM & AI-agent integration"]
     interests  = ["machine learning", "large-scale data systems", "algorithms", "sustainable compute"]
     fun_fact   = "Captained my high-school math competition team — still a sucker for a good puzzle."
 
@@ -38,10 +38,10 @@ class Alessio:
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>🤖 Gedyon</h3>
-      <sub><b>Software &amp; AI Engineer Intern</b> · Mar 2026 — present</sub>
+      <h3>🎓 MSc Student</h3>
+      <sub><b>EIT Digital · Data Science</b> · Sep 2026 — Jul 2028</sub>
       <br/><br/>
-      Full-stack maintenance, troubleshooting and feature work on the web portal and its databases, plus integration of <b>LLMs and AI agents</b>.
+      Year 1 at <b>Politecnico di Milano</b> (Computer Science &amp; Engineering), Year 2 at <b>KTH Stockholm</b> (Large Scale Data Mining).
     </td>
     <td width="33%" valign="top">
       <h3>👗 Inditex</h3>
@@ -50,10 +50,10 @@ class Alessio:
       Bridging Polimi and Inditex Tech: hands-on <b>AI prototyping</b>, digital-accessibility challenges and an impact-driven charity hackathon at Inditex HQ in Spain.
     </td>
     <td width="33%" valign="top">
-      <h3>🎓 EIT Digital</h3>
-      <sub><b>MSc Data Science</b> · Sep 2026 — Jul 2028</sub>
+      <h3>💻 Hands-on</h3>
+      <sub><b>Software &amp; AI internship</b> · 2026 — present</sub>
       <br/><br/>
-      Year 1 at <b>Politecnico di Milano</b> (Computer Science &amp; Engineering), Year 2 at <b>KTH Stockholm</b> (Large Scale Data Mining).
+      Putting theory into practice on a full-stack web platform and its databases, helping integrate <b>LLMs and AI agents</b>.
     </td>
   </tr>
 </table>
