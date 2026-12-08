@@ -56,7 +56,7 @@ I care about the boring-but-hard stuff that makes AI actually work: **clean data
 
 ## 🏆 Highlights
 
-> **🥇 Winner — 28DIGITAL Master School Kick-off Business Challenge** · Tallinn, Nov 2026
+> **🥇 Winner — 28DIGITAL Master School Kick-off Business Challenge** · Tallinn, Nov 2026<br/>
 > With team *Watt Matters* we won GreenPow's challenge *"Compute Without More Megawatts"* with **HubShift**: a 75 kW GPU pod parked behind an EV fast-charging hub's existing meter, turning idle grid capacity into compute. A scheduler reads charger load and grid price every minute and decides where each job runs — the car always goes first. Zero new megawatts.
 
 - 🎓 **BSc in Computer Science & Engineering** at Politecnico di Milano — graduated July 2026 with **107/110**
@@ -103,13 +103,13 @@ I care about the boring-but-hard stuff that makes AI actually work: **clean data
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LLMs_&_AI_Agents-0B1020?style=flat-square&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Generative_AI-0B1020?style=flat-square&logo=googlegemini&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-0B1020?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/BigQuery-0B1020?style=flat-square&logo=googlebigquery&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JUnit-0B1020?style=flat-square&logo=junit5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Valgrind-0B1020?style=flat-square&logo=gnu&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VHDL-0B1020?style=flat-square"/>
+  <img src="https://img.shields.io/badge/LLMs_&_AI_Agents-1F2547?style=flat-square&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Generative_AI-1F2547?style=flat-square&logo=googlegemini&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-1F2547?style=flat-square&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/BigQuery-1F2547?style=flat-square&logo=googlebigquery&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JUnit-1F2547?style=flat-square&logo=junit5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Valgrind-1F2547?style=flat-square&logo=gnu&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VHDL-1F2547?style=flat-square"/>
 </p>
 
 <br/>
@@ -121,7 +121,7 @@ I care about the boring-but-hard stuff that makes AI actually work: **clean data
 | 🧠 | Artificial Intelligence: an Overview | Politecnico di Milano | 2024 |
 | ⚔️ | Student Tech Clash — "Prompting the Future" | Reply | 2024 |
 | 🗄️ | Intro to SQL | Kaggle | 2025 |
-| 🇬🇧 | B2 First — score 175 | Cambridge English | 2022 |
+| 📘 | B2 First — score 175 | Cambridge English | 2022 |
 
 <br/>
 
