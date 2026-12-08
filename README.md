@@ -11,25 +11,13 @@
 
 <br/>
 
-## `$ whoami`
+## 👋 About me
 
-I'm an **MSc student in Data Science** at the **EIT Digital Master School** — a two-year double degree that takes me from **Politecnico di Milano**, where I'm studying Computer Science & Engineering, to **KTH Royal Institute of Technology** in Stockholm, where I'll focus on **Large Scale Data Mining**. Before that I earned my BSc in Computer Science & Engineering at Polimi.
+<img src="./assets/about.svg" alt="role: MSc Data Science student @ EIT Digital · path: Politecnico di Milano → KTH Stockholm · focus: machine learning, large-scale data, algorithms · also: Inditex Tech Ambassador" width="100%"/>
 
-Outside the classroom I'm an **Inditex Tech Ambassador**, building AI prototypes and tackling digital-accessibility challenges with one of the largest tech teams in retail, and I keep my hands dirty with real-world software and LLM integration work.
+I'm doing a **two-year double MSc in Data Science** with the **EIT Digital Master School**: year one at **Politecnico di Milano** (Computer Science & Engineering), year two at **KTH Stockholm** (Large Scale Data Mining). Outside the classroom I'm an **Inditex Tech Ambassador**, prototyping AI solutions and working on digital-accessibility challenges.
 
 I care about the boring-but-hard stuff that makes AI actually work: **clean data, efficient algorithms and systems that scale**.
-
-```python
-class Alessio:
-    location   = "Milan, IT → Stockholm, SE (2027)"
-    studying   = ["MSc CSE @ Polimi", "MSc Data Science @ EIT Digital", "Large Scale Data Mining @ KTH"]
-    working_on = ["AI prototyping @ Inditex Tech Ambassadors", "LLM & AI-agent integration"]
-    interests  = ["machine learning", "large-scale data systems", "algorithms", "sustainable compute"]
-    fun_fact   = "Captained my high-school math competition team — still a sucker for a good puzzle."
-
-    def say_hi(self) -> str:
-        return "Always up for a chat about data, AI or a hard algorithmic problem 🚀"
-```
 
 <br/>
 
