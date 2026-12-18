@@ -67,6 +67,32 @@ I care about the boring-but-hard stuff that makes AI actually work: **clean data
 
 ## 🧪 Featured projects
 
+### 🗿 [Mesos — distributed multiplayer board game](https://github.com/PietroCasagrande/IS26-AM48)
+<sub>Software Engineering final project · Politecnico di Milano · 2026 · team of 4</sub>
+
+<a href="https://github.com/PietroCasagrande/IS26-AM48"><img src="./assets/mesos.svg" alt="Mesos architecture: TUI and JavaFX clients talk over Socket or RMI to an authoritative server that streams snapshots and deltas, persists matches and stores a MySQL leaderboard" width="100%"/></a>
+
+Full Java implementation of the board game *Mesos*: a **client–server** application where 2–5 players compete over **Socket or RMI** (even mixed in the same match), through a **terminal UI or a JavaFX GUI**. The server is the single source of truth; clients keep a local replica synchronised with an **immutable snapshot + incremental deltas** serialised as polymorphic JSON.
+
+- 🏗️ **Clean MVC** with State, Strategy, Observer, Factory and Memento patterns
+- 🎮 **Concurrent matches** on one server, with per-match synchronisation
+- 💾 **Crash recovery**: matches persisted to disk and re-pushed to clients on restart
+- 🏆 **Leaderboard on MySQL** via HikariCP and prepared statements
+- 🧪 **JUnit 5, Mockito and AssertJ** across model, phases, serialisation and networking
+
+Built in a team of 4: we worked in iterations, each of us contributing across the model, networking, TUI and JavaFX GUI.
+
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaFX-1F2547?style=flat-square&logo=java&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Socket_+_RMI-7C9CFF?style=flat-square"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white"/>
+</p>
+
+<br/>
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -107,6 +133,7 @@ I care about the boring-but-hard stuff that makes AI actually work: **clean data
   <img src="https://img.shields.io/badge/Generative_AI-1F2547?style=flat-square&logo=googlegemini&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-1F2547?style=flat-square&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/BigQuery-1F2547?style=flat-square&logo=googlebigquery&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaFX-1F2547?style=flat-square&logo=java&logoColor=white"/>
   <img src="https://img.shields.io/badge/JUnit-1F2547?style=flat-square&logo=junit5&logoColor=white"/>
   <img src="https://img.shields.io/badge/Valgrind-1F2547?style=flat-square&logo=gnu&logoColor=white"/>
   <img src="https://img.shields.io/badge/VHDL-1F2547?style=flat-square"/>
